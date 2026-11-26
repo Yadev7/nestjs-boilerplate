@@ -34,7 +34,7 @@ export class FilesLocalService {
     const cleanFilename = basename(file.path.replace(/\\/g, '/'));
 
     // Store the relative API path so the automatic transformer results in the full URL
-    const relativePath = `api/v1/files/${cleanFilename}`;
+    const relativePath = `/api/v1/files/${cleanFilename}`;
 
     return {
       file: await this.fileRepository.create({
